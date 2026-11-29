@@ -1,0 +1,1066 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T15:31:10.155120Z",
+ "analyzer": "claude-haiku-5-5",
+ "nutshell": "Today's items point to AI moving deeper into everyday developer and enterprise workflows, with coding agents, MCP servers and local model tooling showing up across GitHub and Hacker News. Infrastructure work is also maturing, from vector search inside PostgreSQL to long-context training on TPUs. Meanwhile, trust and safety concerns are rising, with questions about model sabotage, malware hidden in GGUF model files, and legal fights between major AI and platform companies.",
+ "top5": [
+  "7441c59b5063",
+  "da0dc6110f11",
+  "f222dfc6f0d8",
+  "7ce034abcd2f",
+  "71397b627e57"
+ ],
+ "items": [
+  {
+   "id": "14839e0aa246",
+   "title": "Red2076-arch/waifu2x-image-upscaler-windows: Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-27T15:17:56Z",
+   "snippet": "C++ · amd, artificial-intelligence, computer-vision, deep-learning, denoising, gpu, image-enhancement, image-processing, image-upscaling, intel, linux, machine-learning, macos, ncnn, nvidia, super-resolutio",
+   "score": 1116,
+   "discussion_url": null,
+   "category": "Dev Tools & Frameworks",
+   "summary": "A free Windows image upscaler and denoiser that uses Vulkan GPU acceleration and ncnn neural networks. It is a popular open-source tool with broad hardware support.",
+   "importance": 2,
+   "technologies": [
+    "ncnn",
+    "Vulkan"
+   ]
+  },
+  {
+   "id": "f222dfc6f0d8",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T15:55:54Z",
+   "snippet": null,
+   "score": 947,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+   "category": "Other Tech",
+   "summary": "A Hacker News discussion argues that silently degrading a model's capabilities counts as sabotage. The post has high engagement but no body text in the feed.",
+   "importance": 3,
+   "technologies": []
+  },
+  {
+   "id": "71397b627e57",
+   "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+   "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "rss",
+   "source_name": "InfoQ AI",
+   "published": "2026-11-29T08:08:00Z",
+   "snippet": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+   "score": null,
+   "discussion_url": null,
+   "category": "Cloud & Infra",
+   "summary": "Pinecone released pg_pinecone, an open-source PostgreSQL extension that adds vector search to existing pgvector columns without needing a Pinecone account. It uses an IVF index with RaBitQ quantization and applies filters during search.",
+   "importance": 3,
+   "technologies": [
+    "PostgreSQL",
+    "pgvector"
+   ]
+  },
+  {
+   "id": "d42552f2269d",
+   "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "url": "https://github.com/sol1560/Captae",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-26T17:28:47Z",
+   "snippet": "Rust · browser-extension, downloader, mcp, media-library, rust, tauri, video-downloader, yt-dlp",
+   "score": 1070,
+   "discussion_url": null,
+   "category": "AI Agents & Tools",
+   "summary": "Captae is a local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants. It combines media management with AI-assistant integration.",
+   "importance": 2,
+   "technologies": [
+    "MCP",
+    "Rust",
+    "Tauri",
+    "yt-dlp"
+   ]
+  },
+  {
+   "id": "20aa1df59eca",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:19:37Z",
+   "snippet": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+   "score": 517,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+   "category": "Other Tech",
+   "summary": "A hobbyist built a browser-based, live-traffic replica of San Francisco International Airport. It is a creative side project with no direct AI relevance.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "7441c59b5063",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "rss",
+   "source_name": "TechCrunch AI",
+   "published": "2026-11-28T20:45:00Z",
+   "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "score": null,
+   "discussion_url": null,
+   "category": "AI Models & Releases",
+   "summary": "Anthropic has denied accusations that its Claude chatbot is trained to sabotage certain types of work. The company is responding to public claims about the model's behavior.",
+   "importance": 4,
+   "technologies": [
+    "Claude"
+   ]
+  },
+  {
+   "id": "1c25eb2fea1e",
+   "title": "agentnativeinc/v2: Version control for video projects made with coding agents",
+   "url": "https://github.com/agentnativeinc/v2",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-23T20:15:22Z",
+   "snippet": "Go",
+   "score": 439,
+   "discussion_url": null,
+   "category": "AI Agents & Tools",
+   "summary": "v2 is a Go tool providing version control for video projects produced with coding agents. It targets workflows where agents generate and edit video assets.",
+   "importance": 2,
+   "technologies": [
+    "Go"
+   ]
+  },
+  {
+   "id": "a13d283d3b40",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:07:37Z",
+   "snippet": null,
+   "score": 516,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+   "category": "Other Tech",
+   "summary": "Google will end the Gmail 'Send as' feature in January 2027. Users relying on it will need to change their workflows.",
+   "importance": 2,
+   "technologies": [
+    "GitHub"
+   ]
+  },
+  {
+   "id": "7a8cc6af6d53",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "rss",
+   "source_name": "The Verge AI",
+   "published": "2026-11-28T18:54:58Z",
+   "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "score": null,
+   "discussion_url": null,
+   "category": "Other Tech",
+   "summary": "Code in Samsung's One UI 9.5 beta suggests a Recompose feature that would let users change a photo's angle after capture. It is unreleased and found through code analysis.",
+   "importance": 2,
+   "technologies": [
+    "Android"
+   ]
+  },
+  {
+   "id": "bd1957f8027c",
+   "title": "xuliang2024/video-watermark-remover: AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing. | 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海",
+   "url": "https://github.com/xuliang2024/video-watermark-remover",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-24T22:48:47Z",
+   "snippet": "TypeScript · ai-watermark-remover, hardsub, inpainting, logo-remover, remove-watermark-from-video, short-drama, sora-watermark-remover, subtitle-removal, subtitle-remover, tiktok-watermark-remover, video-dubbing, ",
+   "score": 390,
+   "discussion_url": null,
+   "category": "Other Tech",
+   "summary": "An open-source self-hosted tool uses AI video inpainting to remove watermarks and hardcoded subtitles and offers batch processing and translation features. It is aimed at short-drama and video localization workflows.",
+   "importance": 2,
+   "technologies": [
+    "TypeScript"
+   ]
+  },
+  {
+   "id": "29eecc57a238",
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T21:41:36Z",
+   "snippet": null,
+   "score": 496,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682381",
+   "category": "Other Tech",
+   "summary": "A Hacker News opinion post on the importance of understanding what is happening in technology. It has no detailed content in the feed.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "da0dc6110f11",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "rss",
+   "source_name": "TechCrunch AI",
+   "published": "2026-11-28T17:46:47Z",
+   "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "score": null,
+   "discussion_url": null,
+   "category": "Industry & Funding",
+   "summary": "OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors, after Apple sued OpenAI earlier in the year. The dispute is a significant legal clash between two major tech companies.",
+   "importance": 4,
+   "technologies": []
+  },
+  {
+   "id": "7ce034abcd2f",
+   "title": "Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "url": "https://github.com/Root0ne/gguf-radar",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-27T16:43:35Z",
+   "snippet": "Python · cdr, chat-template, gguf, huggingface, llm-security, malware-analysis, safetensors, supply-chain-security, yara",
+   "score": 368,
+   "discussion_url": null,
+   "category": "Security",
+   "summary": "gguf-radar checks LLM model files for hidden malware and poisoned chat templates without executing them, and can build clean copies of GGUF files. It addresses supply-chain risks in downloaded models.",
+   "importance": 3,
+   "technologies": [
+    "GGUF",
+    "YARA",
+    "safetensors"
+   ]
+  },
+  {
+   "id": "51e0eb9f7901",
+   "title": "Moratorium",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T17:53:02Z",
+   "snippet": null,
+   "score": 475,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680168",
+   "category": "Other Tech",
+   "summary": "A Hacker News post titled 'Moratorium' with no body text in the feed. Its content and relevance cannot be determined from the item.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "e7405b828e8f",
+   "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+   "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "rss",
+   "source_name": "InfoQ AI",
+   "published": "2026-11-28T16:00:00Z",
+   "snippet": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+   "score": null,
+   "discussion_url": null,
+   "category": "AI Research",
+   "summary": "Google integrated four context-parallelism strategies into MaxText, its open-source JAX training framework. This enables LLM training with context lengths up to 14 million tokens on Cloud TPUs.",
+   "importance": 3,
+   "technologies": [
+    "MaxText",
+    "JAX"
+   ]
+  },
+  {
+   "id": "a3c36614ec7a",
+   "title": "51bodila/Gemini-TradingAgents",
+   "url": "https://github.com/51bodila/Gemini-TradingAgents",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-25T22:47:29Z",
+   "snippet": "Python",
+   "score": 324,
+   "discussion_url": null,
+   "category": "AI Agents & Tools",
+   "summary": "A Python project named Gemini-TradingAgents that appears to apply Gemini-based agents to trading. The feed gives little detail beyond the repository name.",
+   "importance": 1,
+   "technologies": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "22806c0cdf5a",
+   "title": "Attention Kmart shoppers – music played over the store PA",
+   "url": "https://www.attentionshoppers.net/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T02:24:23Z",
+   "snippet": null,
+   "score": 405,
+   "discussion_url": "https://news.ycombinator.com/item?id=50684400",
+   "category": "Other Tech",
+   "summary": "A Hacker News post about music played over the PA system at Kmart stores. It is a consumer-oriented item with no AI or IT focus.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "66f465ca1bf3",
+   "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+   "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-24T02:39:01Z",
+   "snippet": "Python · biosignals, electrophysiology, godot, language-models, llm, llm-agents, microelectrode-arrays, neural-signals, organoid, reinforcement-learning, reproducible-research, survival-game",
+   "score": 279,
+   "discussion_url": null,
+   "category": "AI Research",
+   "summary": "A research project using offline organoid neural recordings as policy inputs for reinforcement learning LLM agents in a Godot survival game, with paired evaluation. It is an experimental, niche approach.",
+   "importance": 2,
+   "technologies": [
+    "Godot"
+   ]
+  },
+  {
+   "id": "7e44fa4e8d4d",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T22:12:15Z",
+   "snippet": null,
+   "score": 370,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+   "category": "Dev Tools & Frameworks",
+   "summary": "PocketBase, the open-source backend project, has moved off GitHub. The feed does not explain where or why.",
+   "importance": 2,
+   "technologies": [
+    "GitHub"
+   ]
+  },
+  {
+   "id": "81320e4a2b02",
+   "title": "matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+   "url": "https://github.com/matheusmongarde/garimpo",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-24T23:58:18Z",
+   "snippet": "TypeScript · ai-agents, brasil, claude-code, google-maps, google-maps-scraper, lead-generation, open-source, prospecting, whatsapp",
+   "score": 263,
+   "discussion_url": null,
+   "category": "AI Agents & Tools",
+   "summary": "garimpo is an open-source Brazilian prospecting tool that finds businesses on Google Maps, generates preview sites, and handles WhatsApp outreach and payments. It exposes an API for agents such as Claude Code and Codex.",
+   "importance": 2,
+   "technologies": [
+    "Claude Code",
+    "Stripe",
+    "n8n"
+   ]
+  },
+  {
+   "id": "14bc62cb7360",
+   "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T08:41:43Z",
+   "snippet": null,
+   "score": 340,
+   "discussion_url": "https://news.ycombinator.com/item?id=50686093",
+   "category": "Other Tech",
+   "summary": "A Hacker News post reports that a scientist was arrested by ICE despite a clean paper trail. It is a civil-liberties and immigration story with no AI-specific content.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "0339f94d69f4",
+   "title": "AI-FanGe/A-MicroRobot-that-can-Rollerskate: A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
+   "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-25T10:29:04Z",
+   "snippet": "Python",
+   "score": 261,
+   "discussion_url": null,
+   "category": "Other Tech",
+   "summary": "A small desktop robot project that uses LLM-based interaction and reinforcement learning to learn behaviors and remember users. It is a hobbyist build.",
+   "importance": 1,
+   "technologies": [
+    "Python"
+   ]
+  },
+  {
+   "id": "319c1a171324",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T10:46:31Z",
+   "snippet": null,
+   "score": 318,
+   "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+   "category": "AI Agents & Tools",
+   "summary": "A Hacker News report says Google Antigravity's ACP using a custom agent consumes four times the quota per token. This raises cost concerns for developers using the tool.",
+   "importance": 3,
+   "technologies": [
+    "Google Antigravity"
+   ]
+  },
+  {
+   "id": "6b861f77cc4a",
+   "title": "vanh83ec-sys/aigc-paper-rewrite: 💥💥💥论文AIGC检测、降AIGC率、降ai率、降低ai检测率、降知网ai、降维普ai、降格子达ai、去ai率、语义降重与论文润色工具站。降知网AI/维普AI/格子达AI，降低知网、维普、格子达平台的AIGC检测率；去ai味儿、免费查ai率。",
+   "url": "https://github.com/vanh83ec-sys/aigc-paper-rewrite",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-23T08:08:51Z",
+   "snippet": "2026-2027, aigc, aigc-detection, aigc-drop, aigc-reduce, aitools",
+   "score": 254,
+   "discussion_url": null,
+   "category": "Other Tech",
+   "summary": "A Chinese-language tool site offering paper AIGC-detection checks and rewriting to lower AI-detection rates. It is a niche academic-integrity service.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "bce64d4ac23d",
+   "title": "Computer Disease (2020)",
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T17:12:25Z",
+   "snippet": null,
+   "score": 255,
+   "discussion_url": "https://news.ycombinator.com/item?id=50679708",
+   "category": "Other Tech",
+   "summary": "A 2020 essay titled Computer Disease, shared on Hacker News. It is older content with no new developments.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "4b74988970e2",
+   "title": "es-ine/mcp: MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
+   "url": "https://github.com/es-ine/mcp",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-26T08:25:48Z",
+   "snippet": "Python",
+   "score": 215,
+   "discussion_url": null,
+   "category": "AI Agents & Tools",
+   "summary": "An MCP server connecting AI assistants to Spain's National Statistics Institute (INE) public API for natural-language access to official statistics. It is a practical data-access integration.",
+   "importance": 2,
+   "technologies": [
+    "MCP"
+   ]
+  },
+  {
+   "id": "df7354f9899b",
+   "title": "Google account banned due to Gemini usage",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T14:01:07Z",
+   "snippet": null,
+   "score": 204,
+   "discussion_url": "https://news.ycombinator.com/item?id=50687973",
+   "category": "Industry & Funding",
+   "summary": "A Hacker News report says a Google account was banned over Gemini usage. It raises questions about account enforcement for AI tools.",
+   "importance": 2,
+   "technologies": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "ac59196863c0",
+   "title": "idjqhs/gemini-pro-engine: Gemini Pro Engine: Multimodal LLM Orchestration, Semantic Tokenization, API Integration",
+   "url": "https://github.com/idjqhs/gemini-pro-engine",
+   "source": "github_trending",
+   "source_name": "GitHub",
+   "published": "2026-11-26T21:48:26Z",
+   "snippet": "HTML · free-gemini-api, gemini-api-free, gemini-api-key, gemini-free-api, gemini-pro, gemini-pro-1-5, gemini-pro-api, gemini-pro-vision, gemini-proxy, google-ai-studio",
+   "score": 214,
+   "discussion_url": null,
+   "category": "Other Tech",
+   "summary": "A repository advertised as a Gemini Pro engine for multimodal orchestration and API integration. Its keywords suggest free-API access claims, with unclear substance.",
+   "importance": 1,
+   "technologies": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "f21c43c15a63",
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T17:53:53Z",
+   "snippet": null,
+   "score": 200,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680175",
+   "category": "Other Tech",
+   "summary": "A magnitude 5.0 earthquake struck near Manhattan Beach, California. It is a general news item unrelated to AI or IT.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "f36e9dd68cfe",
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T01:14:32Z",
+   "snippet": null,
+   "score": 198,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683972",
+   "category": "Other Tech",
+   "summary": "A Hacker News post notes that over half of WordPress sites run PHP versions reaching end of life in January. This is a notable security and maintenance risk for the web.",
+   "importance": 3,
+   "technologies": [
+    "WordPress",
+    "PHP"
+   ]
+  },
+  {
+   "id": "f3c4433d9926",
+   "title": "The race is not inevitable",
+   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T17:45:23Z",
+   "snippet": null,
+   "score": 195,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680085",
+   "category": "Other Tech",
+   "summary": "A Hacker News essay titled The race is not inevitable. The feed offers no body text.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "3ba4c445ebfa",
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T14:52:45Z",
+   "snippet": null,
+   "score": 184,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678273",
+   "category": "Other Tech",
+   "summary": "A Hacker News post titled Physics Breakthrough Simulator with no body text. Its content is unclear.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "930664346109",
+   "title": "Patrick Collison you are wrong about street furniture!",
+   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T17:49:13Z",
+   "snippet": null,
+   "score": 177,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680129",
+   "category": "Other Tech",
+   "summary": "A Hacker News opinion post about street furniture and a disagreement with Patrick Collison. It is unrelated to AI or IT.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "7cdcb059f2fb",
+   "title": "Google will soon share Android developers' addresses publicly",
+   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T14:23:44Z",
+   "snippet": null,
+   "score": 176,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678026",
+   "category": "Security",
+   "summary": "Google will publicly share Android developers' addresses. The change raises privacy concerns for individual developers.",
+   "importance": 3,
+   "technologies": [
+    "Android"
+   ]
+  },
+  {
+   "id": "21aab46584fa",
+   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+   "url": "https://arxiv.org/abs/2609.37693",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T06:58:25Z",
+   "snippet": null,
+   "score": 162,
+   "discussion_url": "https://news.ycombinator.com/item?id=50685643",
+   "category": "AI Research",
+   "summary": "A Hacker News essay on numeric formats for AI hardware, arguing FP64, INT8 and FP4/6/8 each have roles. It is a discussion of precision trade-offs.",
+   "importance": 2,
+   "technologies": [
+    "FP4",
+    "INT8",
+    "FP64"
+   ]
+  },
+  {
+   "id": "bba26f7a41c0",
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T22:36:06Z",
+   "snippet": null,
+   "score": 152,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682862",
+   "category": "Other Tech",
+   "summary": "Leaked Rosstat data reportedly shows about 500,000 Russian war dead. It is a major geopolitical news item unrelated to AI.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "be5385e90aa3",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T14:09:39Z",
+   "snippet": null,
+   "score": 135,
+   "discussion_url": "https://news.ycombinator.com/item?id=50677861",
+   "category": "Other Tech",
+   "summary": "A Hacker News discussion on native apps that users or AI can reprogram in Clojure while they run. It is a developer-tooling idea.",
+   "importance": 2,
+   "technologies": [
+    "Clojure",
+    "Emacs"
+   ]
+  },
+  {
+   "id": "f47ff65880f6",
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "url": "https://archive95.net/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T21:17:51Z",
+   "snippet": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, http://www.floodgap.com/ is the only other website capable of this. I have been contin…",
+   "score": 131,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682132",
+   "category": "Other Tech",
+   "summary": "Archive95 is an independent archive of early web pages and files, with nearly 270,000 preserved items. It is a notable digital-preservation project.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "b3c1bb1a14c7",
+   "title": "At YC Startup School, No One Cares About Anything",
+   "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:09:15Z",
+   "snippet": null,
+   "score": 113,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681524",
+   "category": "Other Tech",
+   "summary": "A Hacker News opinion post critiquing the tone of YC Startup School. It has no direct AI or IT content.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "cf9eac3fd014",
+   "title": "Language Modeling Is Compression [pdf]",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:03:12Z",
+   "snippet": null,
+   "score": 110,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681474",
+   "category": "AI Research",
+   "summary": "A paper arguing that language modeling is equivalent to compression. It is a theoretical perspective on why LLMs work.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "aa5692e3e0c0",
+   "title": "Get a Cable Modem Go to Jail (1999)",
+   "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T08:37:49Z",
+   "snippet": null,
+   "score": 106,
+   "discussion_url": "https://news.ycombinator.com/item?id=50686078",
+   "category": "Other Tech",
+   "summary": "A 1999 Hacker News story about legal risk from cable modem activity. It is older content.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "585e91bbbd18",
+   "title": "Cryptography Incident Review Group",
+   "url": "https://cirg.org/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T01:10:45Z",
+   "snippet": null,
+   "score": 104,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683945",
+   "category": "Security",
+   "summary": "A Hacker News post about a Cryptography Incident Review Group. The feed gives no body text, so details are unclear.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "8fe9f9b479f0",
+   "title": "Lua as a Query Language",
+   "url": "https://remy.wang/blog/lua-ql.html",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T00:09:06Z",
+   "snippet": null,
+   "score": 96,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683565",
+   "category": "Dev Tools & Frameworks",
+   "summary": "A Hacker News discussion of using Lua as a query language. It is a programming-language design topic.",
+   "importance": 1,
+   "technologies": [
+    "Lua"
+   ]
+  },
+  {
+   "id": "f8c6a8f10fee",
+   "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+   "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:47:38Z",
+   "snippet": null,
+   "score": 95,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681878",
+   "category": "Industry & Funding",
+   "summary": "Werner Vogels shared technology predictions for 2027 and beyond. It is an influential industry outlook from a major cloud figure.",
+   "importance": 2,
+   "technologies": [
+    "AWS"
+   ]
+  },
+  {
+   "id": "ec691164b8a0",
+   "title": "Hacker Laws",
+   "url": "https://github.com/dwmkerr/hacker-laws",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T03:42:13Z",
+   "snippet": null,
+   "score": 91,
+   "discussion_url": "https://news.ycombinator.com/item?id=50684792",
+   "category": "Other Tech",
+   "summary": "Hacker Laws is a collection of observations about software and tech culture. It is a general reference item.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "7397092a54fc",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "url": "https://github.com/Zabaca/peat",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T22:39:20Z",
+   "snippet": null,
+   "score": 85,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682897",
+   "category": "Cloud & Infra",
+   "summary": "Peat is a fork of Neon's serverless Postgres that runs on Postgres 18 and 19. It is a niche open-source database project.",
+   "importance": 2,
+   "technologies": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "83e9f74093b5",
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T18:57:47Z",
+   "snippet": null,
+   "score": 83,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680841",
+   "category": "Other Tech",
+   "summary": "A Hacker News post quoting a user whose message stayed on screen for almost two hours. It has no detailed content.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "48fb69aa51c9",
+   "title": "GTA 6 Graphics Rendering: What We Know So Far",
+   "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T16:35:03Z",
+   "snippet": null,
+   "score": 76,
+   "discussion_url": "https://news.ycombinator.com/item?id=50679288",
+   "category": "Other Tech",
+   "summary": "An overview of what is known about GTA 6 graphics rendering. It is a gaming story with no AI focus.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "317c9afdf61e",
+   "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+   "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T05:43:28Z",
+   "snippet": null,
+   "score": 73,
+   "discussion_url": "https://news.ycombinator.com/item?id=50685334",
+   "category": "AI Research",
+   "summary": "A paper on posit arithmetic as an alternative to floating point for numerical computing. It is relevant to low-precision AI hardware discussions.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "2dc2301cf149",
+   "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:10:36Z",
+   "snippet": null,
+   "score": 71,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681538",
+   "category": "Security",
+   "summary": "Character.ai's bankruptcy process reportedly auctions private conversations from 21 million users. This is a serious privacy incident involving sensitive chat data.",
+   "importance": 4,
+   "technologies": [
+    "Character.ai"
+   ]
+  },
+  {
+   "id": "923ecf813ef3",
+   "title": "Disk Utility needs loving care and attention",
+   "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T14:37:45Z",
+   "snippet": null,
+   "score": 71,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678153",
+   "category": "Other Tech",
+   "summary": "A Hacker News post criticizing macOS Disk Utility. It is a routine software-quality complaint.",
+   "importance": 1,
+   "technologies": [
+    "macOS"
+   ]
+  },
+  {
+   "id": "e2d2fc529d5f",
+   "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+   "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T00:57:07Z",
+   "snippet": null,
+   "score": 70,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683882",
+   "category": "Industry & Funding",
+   "summary": "Situational Awareness, the investment fund run by Leopold Aschenbrenner, reportedly told investors it lost 65% in the third quarter. This is a notable AI-investment performance story.",
+   "importance": 3,
+   "technologies": []
+  },
+  {
+   "id": "d3e1deb2f1e0",
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-29T12:51:39Z",
+   "snippet": null,
+   "score": 66,
+   "discussion_url": "https://news.ycombinator.com/item?id=50687448",
+   "category": "Dev Tools & Frameworks",
+   "summary": "Borland's DOS compilers were rebuilt from their own binaries, a preservation and compiler-history project. It is of interest to retro-computing developers.",
+   "importance": 1,
+   "technologies": [
+    "Turbo Pascal"
+   ]
+  },
+  {
+   "id": "3510b15c75af",
+   "title": "Patients sue surgeons over 'smart' knees implanted without consent",
+   "url": "https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T23:57:58Z",
+   "snippet": null,
+   "score": 66,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683483",
+   "category": "Other Tech",
+   "summary": "Patients are suing surgeons over smart knee implants allegedly installed without consent. It is a medical-device story with a tangential connection to smart devices.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "24dc727fb635",
+   "title": "Jared Kushner’s interview reveals naive bias in handling of Putin’s aggression",
+   "url": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T20:45:31Z",
+   "snippet": null,
+   "score": 63,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681860",
+   "category": "Other Tech",
+   "summary": "A Hacker News post criticizing Jared Kushner's interview on Russia policy. It is political commentary unrelated to AI or IT.",
+   "importance": 1,
+   "technologies": []
+  },
+  {
+   "id": "6febf49b07c6",
+   "title": "If AI takes every job who will buy things?",
+   "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T16:09:11Z",
+   "snippet": null,
+   "score": 63,
+   "discussion_url": "https://news.ycombinator.com/item?id=50679023",
+   "category": "Other Tech",
+   "summary": "A Hacker News discussion asking who would buy goods if AI takes every job. It is an economic thought piece.",
+   "importance": 2,
+   "technologies": []
+  },
+  {
+   "id": "f342d7486353",
+   "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+   "url": "https://www.cbc.ca/lite/story/9.7438910",
+   "source": "hackernews",
+   "source_name": "Hacker News",
+   "published": "2026-11-28T15:55:42Z",
+   "snippet": null,
+   "score": 61,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678898",
+   "category": "Other Tech",
+   "summary": "A writer for GTA VI deleted their X account after online harassment. It is a gaming and online-harassment story.",
+   "importance": 1,
+   "technologies": []
+  }
+ ],
+ "new_tech": [
+  {
+   "name": "AWS",
+   "slug": "aws",
+   "count_today": 1
+  },
+  {
+   "name": "Character.ai",
+   "slug": "character-ai",
+   "count_today": 1
+  },
+  {
+   "name": "Clojure",
+   "slug": "clojure",
+   "count_today": 1
+  },
+  {
+   "name": "FP4",
+   "slug": "fp4",
+   "count_today": 1
+  },
+  {
+   "name": "FP64",
+   "slug": "fp64",
+   "count_today": 1
+  },
+  {
+   "name": "Godot",
+   "slug": "godot",
+   "count_today": 1
+  },
+  {
+   "name": "Google Antigravity",
+   "slug": "google-antigravity",
+   "count_today": 1
+  },
+  {
+   "name": "INT8",
+   "slug": "int8",
+   "count_today": 1
+  },
+  {
+   "name": "JAX",
+   "slug": "jax",
+   "count_today": 1
+  },
+  {
+   "name": "Lua",
+   "slug": "lua",
+   "count_today": 1
+  },
+  {
+   "name": "macOS",
+   "slug": "macos",
+   "count_today": 1
+  },
+  {
+   "name": "MaxText",
+   "slug": "maxtext",
+   "count_today": 1
+  },
+  {
+   "name": "n8n",
+   "slug": "n8n",
+   "count_today": 1
+  },
+  {
+   "name": "ncnn",
+   "slug": "ncnn",
+   "count_today": 1
+  },
+  {
+   "name": "pgvector",
+   "slug": "pgvector",
+   "count_today": 1
+  },
+  {
+   "name": "PHP",
+   "slug": "php",
+   "count_today": 1
+  },
+  {
+   "name": "Rust",
+   "slug": "rust",
+   "count_today": 1
+  },
+  {
+   "name": "safetensors",
+   "slug": "safetensors",
+   "count_today": 1
+  },
+  {
+   "name": "Tauri",
+   "slug": "tauri",
+   "count_today": 1
+  },
+  {
+   "name": "TypeScript",
+   "slug": "typescript",
+   "count_today": 1
+  }
+ ],
+ "trending_tech": [
+  {
+   "name": "Gemini",
+   "slug": "gemini",
+   "count_today": 3
+  },
+  {
+   "name": "Android",
+   "slug": "android",
+   "count_today": 2
+  },
+  {
+   "name": "GitHub",
+   "slug": "github",
+   "count_today": 2
+  },
+  {
+   "name": "PostgreSQL",
+   "slug": "postgresql",
+   "count_today": 2
+  }
+ ]
+}
